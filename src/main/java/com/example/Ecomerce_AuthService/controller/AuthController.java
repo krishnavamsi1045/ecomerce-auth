@@ -29,7 +29,7 @@ public class AuthController {
     }
 
     @PostMapping("/register")
-    public ResponseEntity<Map<String, String>> register(
+    public ResponseEntity<String> register(
             @RequestBody RegisterUserRequest request) {
 
         log.info("User registration request received");
@@ -40,11 +40,11 @@ public class AuthController {
 
         return ResponseEntity
                 .status(HttpStatus.CREATED)
-                .body(Map.of("message", "User registered successfully"));
+                .body( "User registered successfully");
     }
 
     @PostMapping("/login")
-    public ResponseEntity<Map<String, String>> login(
+    public ResponseEntity<String> login(
             @RequestBody LoginRequest request) {
 
         log.info("User login request received");
@@ -54,7 +54,7 @@ public class AuthController {
         log.info("User login completed successfully");
 
         return ResponseEntity.ok(
-                Map.of("token", token)
+                 token
         );
     }
 }
