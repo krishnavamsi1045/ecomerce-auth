@@ -1,5 +1,5 @@
 
-CREATE TABLE prod_roles
+CREATE TABLE "Prod_Roles"
 (
     id UUID PRIMARY KEY,
     name VARCHAR(255) NOT NULL
@@ -20,4 +20,4 @@ CREATE TABLE prod_user
 );
 
 CREATE INDEX idx_prod_user_role_id
-    ON prod_user(role_id);
+    ON "Prod_User"(role_id);
