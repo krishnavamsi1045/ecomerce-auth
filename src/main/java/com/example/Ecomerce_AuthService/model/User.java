@@ -6,7 +6,7 @@ import java.time.Instant;
 import java.util.UUID;
 
 @Entity
-@Table(name="Prod_User")
+@Table(name="prod_user")
 public class User {
 
     @Id

@@ -6,7 +6,7 @@ import java.util.UUID;
 
 
 @Entity
-@Table(name="Prod_Roles")
+@Table(name="prod_roles")
 public class Role {
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
